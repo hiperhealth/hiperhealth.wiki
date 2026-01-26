@@ -195,7 +195,7 @@ This project focuses on **clinical utility** and **transparency** rather than ma
 
 **Complexity:** High
 
-**Potential Mentor(s):** Ivan Ogasawara (@xmnlab)
+**Potential Mentor(s):** Ivan Ogasawara (@xmnlab), Aniket Kumar(@dante1620)
 
 ## References
 
